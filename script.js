@@ -8,3 +8,8 @@ if (idade < 18){
 for (let i=1; i < 10; i++){
     console.log(i)
 }
+
+const tecnologia=["HTML", "CSS", "JavaScript","Git"]
+tecnologia.forEach((tec) => {
+    console.log(tec)
+})
