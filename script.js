@@ -5,3 +5,6 @@ if (idade < 18){
     console.log("maior de idade!")
 }
 
+for (let i=1; i < 10; i++){
+    console.log(i)
+}
