@@ -1,0 +1,11 @@
+.caixa {
+    background-color: green;
+    width: 200px;
+    text-align: center;
+}
+
+.ativa {
+    background-color: red;
+    width: 200px;
+    text-align: center;
+}
