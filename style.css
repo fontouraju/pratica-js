@@ -1,11 +1,52 @@
+
 .caixa {
     background-color: green;
-    width: 200px;
+    width: 100px;
     text-align: center;
+    
 }
 
 .ativa {
     background-color: red;
-    width: 200px;
+    width: 100px;
     text-align: center;
+    
+}
+body{
+    background-color: rgb(0,8,26);
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.back{
+    background-color: rgb(0,15,51);
+    padding: 15px 50px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    width: 40%;
+}
+#back{
+    border-left: 3px solid rgb(128, 166, 253);
+}
+.back h3{
+    font-size: 20px;
+    color: rgb(128, 166, 253);
+}
+
+#titulo{
+    color: white;
+    font-size: 18px;
+}
+button{
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color:  rgb(128, 166, 253);
+    color:  rgb(0,8,26);
+    width: 30px 20px;
+}
+input{
+    margin-bottom: 15px;
 }
