@@ -32,5 +32,13 @@ const botao2 = document.querySelector("#botao2")
     botao2.addEventListener("click", function(){
         caixa.classList.toggle("ativa")
     })
+//atividade 6
+const texto = document.querySelector("#texto")
+const botao3 = document.querySelector("#botao3")
+const resposta = document.querySelector("#resposta")
 
-    
+botao3.addEventListener("click", function(){
+    resposta.textContent = texto.value
+})
+
+//atividade 7
