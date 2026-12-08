@@ -57,3 +57,14 @@ botao4.addEventListener("click", function () {
     }
 
 })
+
+//atividade 8
+const lista = document.querySelector("#lista")
+const botao5 = document.querySelector("#botao5")
+
+botao5.addEventListener("click", function(){
+    const li = document.createElement("li")
+
+    li.textContent = "Novo item"
+    lista.appendChild(li)
+})
