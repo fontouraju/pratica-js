@@ -87,3 +87,14 @@ botao6.addEventListener("click", function () {
     })
 
 })
+
+//atividade 10
+const formulario = document.querySelector("#formulario")
+const texto3 = document.querySelector("#texto3")
+const feedback = document.querySelector("#feedback")
+
+formulario.addEventListener("submit", function(event){
+    event.preventDefault()
+
+    feedback.textContent = `Olá, ${texto3.value}! Formulário enviado com sucesso!`
+})
